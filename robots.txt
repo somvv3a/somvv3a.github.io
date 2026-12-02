@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://somvv3a.github.io/sitemap.xml
+Sitemap: https://ismail-sec.netlify.app/sitemap.xml
