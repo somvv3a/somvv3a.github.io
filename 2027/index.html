@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07050f">
+<title>2027</title>
+<meta name="description" content="حاجة صغيرة معمولة ليكي.">
+<meta property="og:title" content="كل سنة وإنتي بخير">
+<meta property="og:description" content="حاجة صغيرة معمولة ليكي… افتحيها.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="stage-1">
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="horizon" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<main id="stage">
+
+  <!-- ===== ١: الختم ===== -->
+  <section class="scene scene-gift is-on" id="sceneGift">
+    <header class="to" id="toBlock">
+      <span class="to-label">إلى</span>
+      <h1 class="to-name" id="toName"></h1>
+      <span class="to-latin" id="toLatin"></span>
+      <span class="rule" aria-hidden="true"></span>
+    </header>
+
+    <div class="envelope-wrap">
+      <div class="halo" aria-hidden="true"></div>
+      <button class="envelope" id="envelope" type="button" aria-label="افتحي الرسالة">
+        <span class="env-back" aria-hidden="true"></span>
+        <span class="env-peek" aria-hidden="true"></span>
+        <span class="env-body" aria-hidden="true"></span>
+        <span class="env-fold-l" aria-hidden="true"></span>
+        <span class="env-fold-r" aria-hidden="true"></span>
+        <span class="env-shade" aria-hidden="true"></span>
+        <span class="env-flap" id="envFlap" aria-hidden="true"></span>
+        <span class="seal" id="seal" aria-hidden="true"><b id="sealLetter">م</b></span>
+      </button>
+      <p class="hint" id="hint"><i class="dot" aria-hidden="true"></i> اكسري الختم</p>
+    </div>
+  </section>
+
+  <!-- ===== ٢: الرسالة ===== -->
+  <section class="scene scene-letter" id="sceneLetter" aria-live="polite">
+    <article class="letter" id="letter">
+      <div class="letter-greet" id="greet"></div>
+      <p class="letter-body" id="body"></p>
+      <div class="letter-heart" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 21s-7.5-4.7-9.4-9A5.3 5.3 0 0 1 12 6.6 5.3 5.3 0 0 1 21.4 12C19.5 16.3 12 21 12 21z" fill="currentColor"/></svg>
+      </div>
+      <button class="cta" id="toSky" type="button">افتحي السما</button>
+    </article>
+  </section>
+
+  <!-- ===== ٣: السما ===== -->
+  <section class="scene scene-sky" id="sceneSky">
+    <div class="year-glow" id="yearGlow" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<div class="sky-text" id="skyText">
+  <p class="closing" id="closing"></p>
+  <p class="sky-hint" id="skyHint">المسي السما</p>
+</div>
+
+<div class="controls">
+  <button class="ctl" id="btnSound" type="button" aria-label="الصوت" aria-pressed="false">♪</button>
+  <button class="ctl" id="btnReplay" type="button" aria-label="من الأول">↻</button>
+</div>
+
+<script src="gift.js"></script>
+</body>
+</html>
